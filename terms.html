@@ -15,9 +15,7 @@
       --code-bg: #1b1e26;
     }
 
-    * {
-      box-sizing: border-box;
-    }
+    * { box-sizing: border-box; }
 
     body {
       margin: 0;
@@ -29,10 +27,7 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    .container {
-      max-width: 780px;
-      margin: 0 auto;
-    }
+    .container { max-width: 780px; margin: 0 auto; }
 
     header {
       border-bottom: 1px solid var(--border);
@@ -58,11 +53,7 @@
       letter-spacing: -0.02em;
     }
 
-    .meta {
-      margin: 0;
-      font-size: 0.92rem;
-      color: var(--muted);
-    }
+    .meta { margin: 0; font-size: 0.92rem; color: var(--muted); }
 
     .summary-card {
       background-color: var(--surface);
@@ -73,17 +64,8 @@
       margin-bottom: 32px;
     }
 
-    .summary-card strong {
-      display: block;
-      margin-bottom: 6px;
-      font-size: 0.98rem;
-    }
-
-    .summary-card p {
-      margin: 0;
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
+    .summary-card strong { display: block; margin-bottom: 6px; font-size: 0.98rem; }
+    .summary-card p { margin: 0; color: var(--muted); font-size: 0.95rem; }
 
     h2 {
       margin: 34px 0 12px;
@@ -93,20 +75,9 @@
       color: var(--text);
     }
 
-    p {
-      margin: 0 0 14px;
-      color: #d6d8df;
-    }
-
-    ul {
-      margin: 0 0 16px;
-      padding-left: 20px;
-      color: #d6d8df;
-    }
-
-    li {
-      margin-bottom: 8px;
-    }
+    p { margin: 0 0 14px; color: #d6d8df; }
+    ul { margin: 0 0 16px; padding-left: 20px; color: #d6d8df; }
+    li { margin-bottom: 8px; }
 
     .app-grid {
       display: grid;
@@ -122,12 +93,7 @@
       padding: 14px 16px;
     }
 
-    .app-name {
-      font-weight: 600;
-      font-size: 1rem;
-      margin-bottom: 4px;
-      color: var(--text);
-    }
+    .app-name { font-weight: 600; font-size: 1rem; margin-bottom: 4px; color: var(--text); }
 
     .pkg {
       font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
@@ -140,14 +106,8 @@
       word-break: break-all;
     }
 
-    a {
-      color: #7ab8ff;
-      text-decoration: none;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
+    a { color: #7ab8ff; text-decoration: none; }
+    a:hover { text-decoration: underline; }
 
     .contact-box {
       background-color: var(--surface);
@@ -157,13 +117,8 @@
       margin-top: 12px;
     }
 
-    .contact-box p {
-      margin: 0 0 6px;
-    }
-
-    .contact-box p:last-child {
-      margin-bottom: 0;
-    }
+    .contact-box p { margin: 0 0 6px; }
+    .contact-box p:last-child { margin-bottom: 0; }
 
     footer {
       margin-top: 48px;
@@ -184,7 +139,7 @@
       <span class="eyebrow">Elmorningstar Studio &middot; Wear OS Watch Faces</span>
       <h1>Terms of Service</h1>
       <p class="meta">
-        Developer: Elmorningstar Studio (Lakshay Sharma) &middot; Effective Date: December 19, 2026
+        Developer: Elmorningstar Studio (Lakshay Sharma) &middot; Effective Date: December 23, 2026
       </p>
     </header>
 
@@ -220,6 +175,10 @@
           <div class="app-name">Pulse Sonar Radar</div>
           <span class="pkg">com.elmorningstar.pulsesonarradar</span>
         </div>
+        <div class="app-card">
+          <div class="app-name">Pulse Emote</div>
+          <span class="pkg">com.elmorningstar.pulseemote</span>
+        </div>
       </div>
       <p>
         Your use of these watch faces is also subject to the
@@ -245,8 +204,8 @@
       <p>
         These watch faces are built using Google's declarative Watch Face Format (WFF v2) for round smartwatches
         running Wear OS 5 or newer (Android API 34+). Visual behavior, ambient display (Always-On Display),
-        and optional complication data depend on your watch hardware, Wear OS version, and the third-party
-        complication providers installed on your device.
+        on-watch sensor displays, and optional complication data depend on your watch hardware, Wear OS version,
+        and the third-party complication providers installed on your device.
       </p>
     </section>
 
@@ -286,8 +245,9 @@
       <h2>7. Disclaimer &amp; Limitation of Liability</h2>
       <p>
         Watch faces display local time and optional system-provided metrics (such as battery level, step count,
-        or heart rate) for general convenience and aesthetic purposes only. They are not medical, navigational,
-        or safety-critical instruments, and accuracy depends on your smartwatch sensors and Wear OS system services.
+        stress indicators, or heart rate) for general convenience and aesthetic purposes only. They are not medical,
+        diagnostic, navigational, or safety-critical instruments, and accuracy depends on your smartwatch sensors
+        and Wear OS system services.
       </p>
       <p>
         To the maximum extent permitted by applicable law, the watch faces are provided on an "as is" and
